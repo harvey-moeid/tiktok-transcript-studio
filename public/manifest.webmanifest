@@ -1,1 +1,21 @@
-{"name":"TikTok Transcript Studio","short_name":"Transcript Studio","start_url":"/","display":"standalone","background_color":"#100d1d","theme_color":"#100d1d","icons":[]}
+{
+  "id": "/",
+  "name": "TikTok Transcript Studio",
+  "short_name": "Transcript Studio",
+  "description": "Transkripsi video TikTok menjadi teks dan subtitle.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#100d1d",
+  "theme_color": "#100d1d",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
