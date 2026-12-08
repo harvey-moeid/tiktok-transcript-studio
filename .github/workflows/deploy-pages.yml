@@ -12,6 +12,10 @@ concurrency:
   group: cloudflare-pages-production
   cancel-in-progress: false
 
+env:
+  # Pinned exact version: npx is not tracked by Dependabot, so bump manually.
+  WRANGLER_VERSION: 4.154.0
+
 jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
@@ -51,4 +55,4 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_PAGES_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
-        run: npx --yes wrangler@4 pages deploy ./public --project-name "$CLOUDFLARE_PAGES_PROJECT" --branch main
+        run: npx --yes "wrangler@${WRANGLER_VERSION}" pages deploy ./public --project-name "$CLOUDFLARE_PAGES_PROJECT" --branch main
